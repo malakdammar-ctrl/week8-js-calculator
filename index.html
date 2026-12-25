@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="calc-container">
+        <h3 class="calc-title">JAVASCRIPT CALCULATOR</h3>
+
+        <div class="calc-screen" id="screen">0</div>
+
+        <div class="calc-keys">
+            <button type="button" class="btn-clear" data-action="clear">C</button>
+            <button type="button" class="btn-clear" data-action="backspace">⌫</button>
+            <button type="button" class="btn-op" data-action="percent">%</button>
+            <button type="button" class="btn-op" data-op="/">÷</button>
+
+            <button type="button" data-num="7">7</button>
+            <button type="button" data-num="8">8</button>
+            <button type="button" data-num="9">9</button>
+            <button type="button" class="btn-op" data-op="*">×</button>
+
+            <button type="button" data-num="4">4</button>
+            <button type="button" data-num="5">5</button>
+            <button type="button" data-num="6">6</button>
+            <button type="button" class="btn-op" data-op="-">−</button>
+
+            <button type="button" data-num="1">1</button>
+            <button type="button" data-num="2">2</button>
+            <button type="button" data-num="3">3</button>
+            <button type="button" class="btn-op" data-op="+">+</button>
+
+            <button type="button" class="btn-zero" data-num="0">0</button>
+            <button type="button" data-action="decimal">.</button>
+            <button type="button" class="btn-equal" data-action="calculate">=</button>
+        </div>
+
+        <p class="shortcuts-note">
+            Use 0-9 for numbers, +, -, *, / for operators, Enter or = to calculate, Escape to clear, Backspace to delete.
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
